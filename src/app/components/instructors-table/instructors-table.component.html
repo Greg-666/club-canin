@@ -1,0 +1,21 @@
+<h1>Moniteurs</h1>
+<table>
+  <thead>
+  <tr>
+    <th>Photo</th>
+    <th>Nom</th>
+    <th>Spécialité</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let instructor of instructors">
+    <td><img [src]="instructor.photoUrl"  alt="Photo de {{instructor.name}}" width="80"></td>
+    <td>{{ instructor.name }}</td>
+    <td>{{ instructor.speciality }}</td>
+
+  </tr>
+  </tbody>
+</table>
+
+
+

@@ -1,0 +1,30 @@
+
+
+
+
+<h1>Liste des activités</h1>
+
+<table>
+
+  <thead>
+  <tr>
+    <th>Nom</th>
+    <th>Description</th>
+    <th>Horaire</th>
+    <th>videos</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let activity of activities">
+    <td>{{activity.name}}</td>
+    <td>{{activity.description}}</td>
+    <td>{{activity.horaire}}</td>
+    <td >
+      <video controls [src]="activity.videoUrl" >
+
+    </video>
+    </td>
+  </tr>
+
+  </tbody>
+</table>
